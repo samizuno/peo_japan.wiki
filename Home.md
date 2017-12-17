@@ -2,6 +2,4 @@
 
 ### 1. [概要](summary)
 
-### 2. [Usages](Usages) 
-
-### 3. [ライセンス](license)
+### 2. [ライセンス](license)
